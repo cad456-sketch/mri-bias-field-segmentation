@@ -37,6 +37,3 @@ Whole-brain grey matter volume changed only +0.9% under the gradient, but by hei
 # Run it
 Open `mri_bias_field_segmentation.ipynb` in Google Colab (or Jupyter) and run all cells. It needs internet on the first run to download the MNI152 data.
 
-
-
-# Built by Christopher Dass
